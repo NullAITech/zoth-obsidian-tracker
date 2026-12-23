@@ -3,7 +3,7 @@
 <p align="center">Local web app and CLI that lists, opens, and checks the Obsidian vault, its 5 ecosystem pillars, and its registered tools on <code>127.0.0.1:8151</code>.</p>
 
 <p align="center">
-  <a href="https://github.com/1nc0gn30/zoth-obsidian-tracker"><img src="https://img.shields.io/badge/license-MIT-green?style=flat-square" alt="License: MIT"></a>
+  <a href="https://github.com/NullAITech/zoth-obsidian-tracker"><img src="https://img.shields.io/badge/license-MIT-green?style=flat-square" alt="License: MIT"></a>
   <a href="http://127.0.0.1:8151"><img src="https://img.shields.io/badge/port-8151_loopback-blue?style=flat-square" alt="Port 8151 loopback"></a>
   <a href="http://127.0.0.1:8151/api/tools"><img src="https://img.shields.io/badge/tools-83_verified-lightgrey?style=flat-square" alt="83 verified tools"></a>
   <a href="http://127.0.0.1:8151/api/pillars"><img src="https://img.shields.io/badge/pillars_5-APKs_7-orange?style=flat-square" alt="5 pillars 7 APKs"></a>
@@ -163,4 +163,4 @@ _Verified 2026-11-15 across the three install surfaces (`/usr/local/bin`, `~/.lo
 
 ## License
 
-MIT. Engineered by Neal Frazier Tech ([@1nc0gn30](https://github.com/1nc0gn30)) · [NullAI Platform](https://nullai.tech) · [zoth-obsidian-tracker](https://github.com/1nc0gn30/zoth-obsidian-tracker)
+MIT. Engineered by Neal Frazier Tech ([@1nc0gn30](https://github.com/1nc0gn30)) · [NullAI Platform](https://nullai.tech) · [zoth-obsidian-tracker](https://github.com/NullAITech/zoth-obsidian-tracker)
